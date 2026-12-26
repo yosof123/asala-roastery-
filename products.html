@@ -1,90 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Asala Roastery | Products</title>
+  <title>محمصة أصالة | المنتجات</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">Asala Roastery</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="site-nav" id="siteNav">
-        <a href="index.html">Home</a>
-        <a class="active" href="products.html">Products</a>
-        <a href="contact.html">Contact</a>
+      <a class="brand" href="index.html">محمصة أصالة</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="تبديل القائمة" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a class="active" href="products.html">المنتجات</a>
+        <a href="contact.html">تواصل معنا</a>
       </nav>
     </div>
   </header>
 
-  <main class="section">
-    <div class="container">
-      <h1 class="section-title">Our Roasted Coffee</h1>
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">محاصيلنا المحمصة</h1>
 
-      <div class="filter-bar" role="group" aria-label="Filter coffee products">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="single-origin">Single Origin</button>
-        <button class="filter-btn" data-filter="blends">Blends</button>
-        <button class="filter-btn" data-filter="espresso">Espresso</button>
+        <div class="filter-bar" role="group" aria-label="تصفية المنتجات">
+          <button class="filter-btn active" type="button" data-filter="all">الكل</button>
+          <button class="filter-btn" type="button" data-filter="single-origin">أحادية المصدر</button>
+          <button class="filter-btn" type="button" data-filter="blends">خلطات</button>
+          <button class="filter-btn" type="button" data-filter="espresso">إسبريسو</button>
+        </div>
+
+        <div class="products-grid">
+          <article class="card product-card" data-category="single-origin">
+            <img class="card-img" src="ethiopia.jpg" alt="قهوة إثيوبيا يرغاشيف" />
+            <h2>إثيوبيا يرغاشيف</h2>
+            <span class="badge">أحادية المصدر</span>
+            <p>عبير زهري مع إيحاءات البرغموت والياسمين المشرقة.</p>
+            <p class="price">$14 / 250 جم</p>
+          </article>
+
+          <article class="card product-card" data-category="single-origin">
+            <img class="card-img" src="Colombia.jpg" alt="قهوة كولومبيا هويلا" />
+            <h2>كولومبيا هويلا</h2>
+            <span class="badge">أحادية المصدر</span>
+            <p>حلاوة كراميل متوازنة مع حمضية التفاح الأحمر.</p>
+            <p class="price">$13 / 250 جم</p>
+          </article>
+
+          <article class="card product-card" data-category="blends">
+            <img class="card-img" src="Brazil1.jpg" alt="خلطة أصالة المنزلية" />
+            <h2>خلطة أصالة المنزلية</h2>
+            <span class="badge">خلطات</span>
+            <p>تحميص متوسط ناعم مع البندق المحمص والشوكولاتة بالحليب.</p>
+            <p class="price">$12 / 250 جم</p>
+          </article>
+
+          <article class="card product-card" data-category="blends">
+            <img class="card-img" src="Turkish.jpg" alt="قهوة تركية تقليدية" />
+            <h2>تحميص تركي تقليدي</h2>
+            <span class="badge">خلطات</span>
+            <p>طحن ناعم بقوام غني ووجه متماسك لعشاق القهوة التركية.</p>
+            <p class="price">$11 / 250 جم</p>
+          </article>
+
+          <article class="card product-card" data-category="espresso">
+            <img class="card-img" src="espresso.jpg" alt="إسبريسو كريما مخملية" />
+            <h2>إسبريسو كريما مخملية</h2>
+            <span class="badge">إسبريسو</span>
+            <p>قوام كثيف مع كاكاو داكن ولمسة لوز محمص.</p>
+            <p class="price">$14 / 250 جم</p>
+          </article>
+
+          <article class="card product-card" data-category="single-origin">
+            <img class="card-img" src="kanya.jpg" alt="قهوة كينيا AA" />
+            <h2>كينيا AA</h2>
+            <span class="badge">أحادية المصدر</span>
+            <p>إيحاءات التوت الأسود العصيرية مع نهاية منعشة وواضحة.</p>
+            <p class="price">$15 / 250 جم</p>
+          </article>
+        </div>
       </div>
-
-      <div class="products-grid">
-        <article class="card product-card" data-category="single-origin">
-          <img class="card-img" src="ethiopia.jpg" alt="Ethiopia Yirgacheffe coffee" />
-          <h2>Ethiopia Yirgacheffe</h2>
-          <span class="badge">Single Origin</span>
-          <p>Floral aroma with bright bergamot and jasmine notes.</p>
-          <p class="price">$14 / 250g</p>
-        </article>
-
-        <article class="card product-card" data-category="single-origin">
-          <img class="card-img" src="Colombia.jpg" alt="Colombia Huila coffee" />
-          <h2>Colombia Huila</h2>
-          <span class="badge">Single Origin</span>
-          <p>Balanced caramel sweetness with red apple acidity.</p>
-          <p class="price">$13 / 250g</p>
-        </article>
-
-        <article class="card product-card" data-category="blends">
-          <img class="card-img" src="brazil.jpg" alt="Asala House Blend coffee" />
-          <h2>Asala House Blend</h2>
-          <span class="badge">Blends</span>
-          <p>Smooth medium roast with toasted hazelnut and milk chocolate.</p>
-          <p class="price">$12 / 250g</p>
-        </article>
-
-        <article class="card product-card" data-category="blends">
-          <img class="card-img" src="Turkish.jpg" alt="Traditional Turkish Roast coffee" />
-          <h2>Traditional Turkish Roast</h2>
-          <span class="badge">Blends</span>
-          <p>Finely ground dark-medium roast for rich foam and body.</p>
-          <p class="price">$11 / 250g</p>
-        </article>
-
-        <article class="card product-card" data-category="espresso">
-          <img class="card-img" src="espresso.jpg" alt="Velvet Crema Espresso" />
-          <h2>Velvet Crema Espresso</h2>
-          <span class="badge">Espresso</span>
-          <p>Syrupy texture with dark cocoa and roasted almond finish.</p>
-          <p class="price">$14 / 250g</p>
-        </article>
-
-        <article class="card product-card" data-category="single-origin">
-          <img class="card-img" src="kanya.jpg" alt="Kenya AA coffee" />
-          <h2>Kenya AA</h2>
-          <span class="badge">Single Origin</span>
-          <p>Juicy blackcurrant notes with a crisp, lingering finish.</p>
-          <p class="price">$15 / 250g</p>
-        </article>
-      </div>
-    </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Asala Roastery. All rights reserved.</p>
+    <div class="container footer-inner">
+      <p>&copy; 2026 محمصة أصالة. جميع الحقوق محفوظة.</p>
+      <nav class="footer-nav" aria-label="روابط التذييل">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
     </div>
   </footer>
 
