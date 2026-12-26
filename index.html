@@ -1,61 +1,79 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>محمصة بنّ الأصالة | الرئيسية</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمصة أصالة | الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand">☕ بنّ الأصالة</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <a class="brand" href="index.html">محمصة أصالة</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="تبديل القائمة" aria-expanded="false">☰</button>
       <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
-        <a href="index.html" class="active">الرئيسية</a>
-        <a href="products.html">المحاصيل</a>
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
         <a href="contact.html">تواصل معنا</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-content">
-        <h1>قهوة مختصة تُحمّص طازجة يومياً</h1>
-        <p>نختار أجود حبوب البن من مزارع مختارة ونحمّصها بدقة لتصل إليك بنكهتها الكاملة وعطرها الأصيل.</p>
-        <a href="products.html" class="btn">استكشف المحاصيل</a>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">تحميص يومي بدفعات صغيرة</span>
+          <h1>قهوة مختصة تُحمّص بحرفية لتصل إلى كوبك بأعلى نكهة</h1>
+          <p>نختار أجود المحاصيل العالمية من إثيوبيا وكولومبيا والبرازيل وكينيا، ونحمّصها بعناية لتناسب الإسبريسو والترشيح والقهوة التركية.</p>
+          <div class="hero-actions">
+            <a class="btn" href="products.html">تصفح المنتجات</a>
+            <a class="btn btn-outline" href="contact.html">اطلب استشارة أو جملة</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="hero-img" src="roasting.jpg" alt="عملية تحميص حبوب القهوة في محمصة أصالة" />
+        </div>
       </div>
     </section>
 
-    <section class="section container">
-      <h2 class="section-title">لماذا محمصة بنّ الأصالة؟</h2>
-      <div class="features-grid">
-        <article class="card">
-          <img src="roasting.jpg" alt="تحميص حبوب البن" class="card-img">
-          <h3>تحميص يومي طازج</h3>
-          <p>نحمّص البن على دفعات صغيرة يومياً لضمان ثبات الجودة والطزاجة في كل كيس.</p>
-        </article>
-        <article class="card">
-          <img src="coffee-farm.jpg" alt="حصاد وحبوب بن مختارة" class="card-img">
-          <h3>مصادر مختارة بعناية</h3>
-          <p>حبوب بن مختصة من إثيوبيا، كولومبيا، والبرازيل، موثقة المصدر والنكهة.</p>
-        </article>
-        <article class="card">
-          <img src="coffee Cup.jpg" alt="كوب قهوة مختصة" class="card-img">
-          <h3>درجات تحميص متعددة</h3>
-          <p>متوفر بدرجات فاتحة، متوسطة، وداكنة لتناسب الإسبريسو والقهوة المقطرة والتركية.</p>
-        </article>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">لماذا محمصة أصالة؟</h2>
+        <div class="features-grid">
+          <article class="card">
+            <img class="card-img" src="ethiopia.jpg" alt="حبوب قهوة مختصة" />
+            <h3>محاصيل مختارة بعناية</h3>
+            <p>نتعاون مع مزارع موثوقة لإبراز الإيحاءات الطبيعية لكل منطقة دون إخفائها.</p>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="espresso.jpg" alt="تحضير الإسبريسو" />
+            <h3>منحنيات تحميص دقيقة</h3>
+            <p>نضبط الحرارة والوقت لكل دفعة لتحقيق توازن مثالي بين الحلاوة والقوام.</p>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="Turkish.jpg" alt="قهوة تركية تقليدية" />
+            <h3>طحن حسب وسيلة التحضير</h3>
+            <p>نوفر خيارات طحن مناسبة للإسبريسو، V60، الفرنسي، والقهوة التركية.</p>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 محمصة بنّ الأصالة — جميع الحقوق محفوظة.</p>
+    <div class="container footer-inner">
+      <p>&copy; 2026 محمصة أصالة. جميع الحقوق محفوظة.</p>
+      <nav class="footer-nav" aria-label="روابط التذييل">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
     </div>
   </footer>
 
-  <script src="js/app.js" defer></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
