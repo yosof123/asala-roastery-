@@ -1,22 +1,21 @@
-// التحقق من النموذج
-document.getElementById('contactForm').addEventListener('submit', function(e) {
-    const email = document.getElementById('email').value;
-    if(!email.includes('@')) {
-        alert("يرجى إدخال بريد إلكتروني صحيح!");
-        e.preventDefault();
-    } else {
-        alert("شكراً لتواصلك معنا!");
-    }
-});
+// قائمة الموبايل
+const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
 
-// إضافة تأثير بسيط عند تمرير الفأرة على الصور
-const images = document.querySelectorAll('img');
-images.forEach(img => {
-    img.addEventListener('mouseover', () => {
-        img.style.transform = "scale(1.05)";
-        img.style.transition = "0.5s";
+if(menuToggle) {
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
     });
-    img.addEventListener('mouseout', () => {
-        img.style.transform = "scale(1)";
+}
+
+// التحقق من النموذج (في صفحة التواصل)
+const form = document.querySelector('form');
+if(form) {
+    form.addEventListener('submit', (e) => {
+        const email = document.getElementById('email').value;
+        if(!email.includes('@')) {
+            alert('يرجى إدخال بريد إلكتروني صحيح!');
+            e.preventDefault();
+        }
     });
-});
+}
