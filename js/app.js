@@ -3,9 +3,27 @@ document.addEventListener("DOMContentLoaded", () => {
   const siteNav = document.getElementById("siteNav");
 
   if (menuToggle && siteNav) {
-    menuToggle.addEventListener("click", () => {
+    const closeMenu = () => {
+      siteNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "فتح القائمة");
+    };
+
+    menuToggle.addEventListener("click", (event) => {
+      event.stopPropagation();
       const isOpen = siteNav.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "إغلاق القائمة" : "فتح القائمة");
+    });
+
+    siteNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!siteNav.contains(event.target) && !menuToggle.contains(event.target)) {
+        closeMenu();
+      }
     });
   }
 
@@ -35,9 +53,13 @@ document.addEventListener("DOMContentLoaded", () => {
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
 
-      const name = document.getElementById("name").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const message = document.getElementById("message").value.trim();
+      const nameInput = document.getElementById("name");
+      const emailInput = document.getElementById("email");
+      const messageInput = document.getElementById("message");
+
+      const name = nameInput ? nameInput.value.trim() : "";
+      const email = emailInput ? emailInput.value.trim() : "";
+      const message = messageInput ? messageInput.value.trim() : "";
       const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
       if (!name || !email || !message) {
