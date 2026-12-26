@@ -1,35 +1,79 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محمصة القهوة | الرئيسية</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمصة أصالة | الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">☕ محمصة القهوة</div>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html">الرئيسية</a></li>
-                <li><a href="products.html">المنتجات</a></li>
-                <li><a href="contact.html">اتصل بنا</a></li>
-            </ul>
-            <div class="menu-toggle" id="menu-toggle">☰</div>
-        </nav>
-    </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">محمصة أصالة</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="تبديل القائمة" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="siteNav" aria-label="القائمة الرئيسية">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section class="hero">
-            <h1>نحمص القهوة بحب</h1>
-            <p>اكتشف نكهات القهوة العالمية من محمصة القهوة</p>
-        </section>
-    </main>
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">تحميص يومي بدفعات صغيرة</span>
+          <h1>قهوة مختصة تُحمّص بحرفية لتصل إلى كوبك بأعلى نكهة</h1>
+          <p>نختار أجود المحاصيل العالمية من إثيوبيا وكولومبيا والبرازيل وكينيا، ونحمّصها بعناية لتناسب الإسبريسو والترشيح والقهوة التركية.</p>
+          <div class="hero-actions">
+            <a class="btn" href="products.html">تصفح المنتجات</a>
+            <a class="btn btn-outline" href="contact.html">اطلب استشارة أو جملة</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="hero-img" src="roasting.jpg" alt="عملية تحميص حبوب القهوة في محمصة أصالة" />
+        </div>
+      </div>
+    </section>
 
-    <footer>
-        <p>جميع الحقوق محفوظة &copy; 2024 محمصة القهوة</p>
-    </footer>
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">لماذا محمصة أصالة؟</h2>
+        <div class="features-grid">
+          <article class="card">
+            <img class="card-img" src="ethiopia.jpg" alt="حبوب قهوة مختصة" />
+            <h3>محاصيل مختارة بعناية</h3>
+            <p>نتعاون مع مزارع موثوقة لإبراز الإيحاءات الطبيعية لكل منطقة دون إخفائها.</p>
+          </article>
 
-    <script src="js/script.js"></script>
+          <article class="card">
+            <img class="card-img" src="espresso.jpg" alt="تحضير الإسبريسو" />
+            <h3>منحنيات تحميص دقيقة</h3>
+            <p>نضبط الحرارة والوقت لكل دفعة لتحقيق توازن مثالي بين الحلاوة والقوام.</p>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="Turkish.jpg" alt="قهوة تركية تقليدية" />
+            <h3>طحن حسب وسيلة التحضير</h3>
+            <p>نوفر خيارات طحن مناسبة للإسبريسو، V60، الفرنسي، والقهوة التركية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 محمصة أصالة. جميع الحقوق محفوظة.</p>
+      <nav class="footer-nav" aria-label="روابط التذييل">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
 </body>
 </html>
