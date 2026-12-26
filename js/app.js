@@ -21,8 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         button.classList.add("active");
 
         productCards.forEach((card) => {
-          const cardCategory = card.dataset.category;
-          const shouldShow = category === "all" || cardCategory === category;
+          const shouldShow = category === "all" || card.dataset.category === category;
           card.classList.toggle("hidden", !shouldShow);
         });
       });
@@ -39,14 +38,21 @@ document.addEventListener("DOMContentLoaded", () => {
       const name = document.getElementById("name").value.trim();
       const email = document.getElementById("email").value.trim();
       const message = document.getElementById("message").value.trim();
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
       if (!name || !email || !message) {
-        formMessage.textContent = "Please fill in all required fields.";
+        formMessage.textContent = "يرجى تعبئة جميع الحقول المطلوبة.";
         formMessage.className = "form-message error";
         return;
       }
 
-      formMessage.textContent = `Thank you, ${name}. Your inquiry has been received by Asala Roastery.`;
+      if (!emailValid) {
+        formMessage.textContent = "يرجى إدخال بريد إلكتروني صحيح.";
+        formMessage.className = "form-message error";
+        return;
+      }
+
+      formMessage.textContent = `شكراً لكِ يا ${name}، تم استلام رسالتك لدى محمصة أصالة.`;
       formMessage.className = "form-message success";
       contactForm.reset();
     });
