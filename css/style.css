@@ -224,10 +224,12 @@ img {
   transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease);
 }
 
-.card:hover {
-  transform: translateY(-6px);
-  border-color: var(--caramel);
-  box-shadow: var(--shadow-hover);
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-6px);
+    border-color: var(--caramel);
+    box-shadow: var(--shadow-hover);
+  }
 }
 
 .card-img {
@@ -311,9 +313,11 @@ img {
   transition: background-color var(--ease), transform var(--ease);
 }
 
-.btn:hover {
-  background-color: var(--caramel-light);
-  transform: translateY(-2px);
+@media (hover: hover) {
+  .btn:hover {
+    background-color: var(--caramel-light);
+    transform: translateY(-2px);
+  }
 }
 
 .btn-outline {
@@ -401,7 +405,24 @@ img {
   text-decoration: underline;
 }
 
-/* Responsive Breakpoint (<= 768px) */
+/* Tablet Breakpoint (769px - 1024px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .features-grid,
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-nav a {
+    padding: 8px 12px;
+    font-size: 0.95rem;
+  }
+
+  .hero-img {
+    height: 290px;
+  }
+}
+
+/* Mobile Breakpoint (<= 768px) */
 @media (max-width: 768px) {
   .menu-toggle {
     display: inline-flex;
